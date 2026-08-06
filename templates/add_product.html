@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Product</title>
+</head>
+<body>
+
+    <h1>Add Product using AI</h1>
+
+    <a href="/">Back to Home</a>
+
+    <hr>
+
+    {% if error %}
+        <p>{{ error }}</p>
+    {% endif %}
+
+    <form method="POST">
+        <label>Paste HTML Content:</label><br><br>
+        <textarea name="html_content" rows="15" cols="80"></textarea>
+        <br><br>
+        <button type="submit">Extract & Upload Product</button>
+    </form>
+
+</body>
+</html>

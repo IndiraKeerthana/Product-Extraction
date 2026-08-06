@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Supplement Store</title>
+</head>
+<body>
+
+    <h1>Supplement Store</h1>
+
+    <a href="/add-product">Add New Product</a>
+
+    <hr>
+
+    <h2>All Products</h2>
+
+    {% if products %}
+        {% for product in products %}
+            <div>
+                <p><strong>Brand:</strong> {{ product.brand }}</p>
+                <p><strong>Name:</strong> {{ product.name }}</p>
+                <p><strong>Price:</strong> {{ product.price }}</p>
+                <p><strong>Category:</strong> {{ product.category }}</p>
+                <p><strong>Benefits:</strong></p>
+                <ul>
+                    {% for benefit in product.benefits %}
+                        <li>{{ benefit }}</li>
+                    {% endfor %}
+                </ul>
+                <hr>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No products added yet.</p>
+    {% endif %}
+
+</body>
+</html>

@@ -1,0 +1,743 @@
+[
+    {
+        "brand": "Centrum",
+        "name": "Centrum Omega-3 Fish Oil",
+        "price": "\u20b9755.65",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Brain & Memory Support"
+        ]
+    },
+    {
+        "brand": "Centrum",
+        "name": "Centrum Omega-3 Fish Oil",
+        "price": "\u20b9755.65",
+        "category": "Fish Oil",
+        "benefits": [
+            "Joint Support",
+            "Heart Support",
+            "Brain & Memory Support"
+        ]
+    },
+    [
+        {
+            "brand": "Centrum",
+            "name": "Centrum Omega-3 Fish Oil",
+            "price": "\u20b9755.65",
+            "category": "Fish Oil",
+            "benefits": [
+                "Joint Support",
+                "Heart Support",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Ace Blend",
+            "name": "Ace Blend Outshine Omega-3",
+            "price": "\u20b9975",
+            "category": "Fish Oil",
+            "benefits": [
+                "Eye Care",
+                "Heart Support",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Neuherbs",
+            "name": "Omega 3 Fish Oil Capsules & Tablets",
+            "price": "\u20b9749",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "YouWeFit",
+            "name": "YouWeFit Omega-3 Fish Oil",
+            "price": "\u20b9899",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Brain & Memory Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "HealthyHey Nutrition",
+            "name": "Fish Oil Omega 3 2000 mg EPA DHA",
+            "price": "\u20b9543",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "MuscleBlaze",
+            "name": "MuscleBlaze MB Fish Oil 1000 mg",
+            "price": "\u20b9709",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "TrueBasics",
+            "name": "TrueBasics Fish Oil with 1150mg Omega-3",
+            "price": "\u20b9869",
+            "category": "Fish Oil",
+            "benefits": [
+                "Eye Care",
+                "Brain & Memory Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Nutrabay",
+            "name": "Nutrabay Fish Oil Omega 3 - 1000mg",
+            "price": "\u20b9399",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Hair, Skin & Nails",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Wellbeing Nutrition",
+            "name": "4x Strength Omega 3 Fish Oil",
+            "price": "\u20b91,454",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Swisse",
+            "name": "Swisse Fish Oil Omega 3, 200 Tablets",
+            "price": "\u20b92,339",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Aiwo",
+            "name": "AIWO Ultimate Omega 3 Triple Strength",
+            "price": "\u20b91,860",
+            "category": "Fish Oil",
+            "benefits": [
+                "Eye Care",
+                "Hair, Skin & Nails",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Bliss Welness",
+            "name": "8X Omega-3 Fish Oil",
+            "price": "\u20b91,899",
+            "category": "Fish Oil",
+            "benefits": [
+                "Heart Support",
+                "Brain & Memory Support",
+                "Bone & Joint Support"
+            ]
+        },
+        {
+            "brand": "Carbamide Forte",
+            "name": "Carbamide Forte Omega 3 Fish Oil 1000mg",
+            "price": "\u20b9389",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Brain & Memory Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "1mg",
+            "name": "Salmon Omega 3 Fish Oil Supplements 1000Mg",
+            "price": "\u20b9595",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Steadfast Nutrition",
+            "name": "Fish Oil \u2013 1000mg Omega-3 with EPA & DHA",
+            "price": "\u20b9800",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Muscleblaze",
+            "name": "Muscleblaze Mb Fish Oil 1000Mg Capsule 60",
+            "price": "\u20b9448.14",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Nveda",
+            "name": "Nveda Omega-3 Fish Oil",
+            "price": "\u20b9670",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Brain & Memory Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Nutridig Healthcare",
+            "name": "Fish Oil Omega-3 Softgel Capsules",
+            "price": "\u20b9295",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Neuherbs",
+            "name": "Omega 3 Fish Oil Capsules & Tablets Online Fish Oil - (200 Softgel)",
+            "price": "\u20b91,999",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Wellbeing Nutrition",
+            "name": "3x Strength Omega 3 Fish Oil",
+            "price": "\u20b9969",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        }
+    ],
+    [
+        {
+            "brand": "Centrum",
+            "name": "Centrum Omega-3 Fish Oil",
+            "price": "\u20b9755.65",
+            "category": "Fish Oil",
+            "benefits": [
+                "Joint Support",
+                "Heart Support",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Ace Blend",
+            "name": "Ace Blend Outshine Omega-3",
+            "price": "\u20b9975",
+            "category": "Fish Oil",
+            "benefits": [
+                "Eye Care",
+                "Heart Support",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Neuherbs",
+            "name": "Omega 3 Fish Oil Capsules & Tablets",
+            "price": "\u20b9749",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "YouWeFit",
+            "name": "YouWeFit Omega-3 Fish Oil",
+            "price": "\u20b9899",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Brain & Memory Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "HealthyHey Nutrition",
+            "name": "Fish Oil Omega 3 2000 mg EPA DHA",
+            "price": "\u20b9543",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Hair, Skin & Nails Support"
+            ]
+        },
+        {
+            "brand": "MuscleBlaze",
+            "name": "MuscleBlaze MB Fish Oil 1000 mg",
+            "price": "\u20b9709",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "TrueBasics",
+            "name": "TrueBasics Fish Oil with 1150mg Omega-3",
+            "price": "\u20b9869",
+            "category": "Fish Oil",
+            "benefits": [
+                "Eye Care",
+                "Brain & Memory Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Nutrabay",
+            "name": "Nutrabay Fish Oil Omega 3 - 1000mg",
+            "price": "\u20b9399",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Hair, Skin & Nails Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Wellbeing Nutrition",
+            "name": "4x Strength Omega 3 Fish Oil",
+            "price": "\u20b91,454",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Swisse",
+            "name": "Swisse Fish Oil Omega 3, 200 Tablets",
+            "price": "\u20b92,339",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Aiwo",
+            "name": "AIWO Ultimate Omega 3 Triple Strength",
+            "price": "\u20b91,860",
+            "category": "Fish Oil",
+            "benefits": [
+                "Eye Care",
+                "Hair, Skin & Nails Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Bliss Welness",
+            "name": "8X Omega-3 Fish Oil",
+            "price": "\u20b91,899",
+            "category": "Fish Oil",
+            "benefits": [
+                "Heart Support",
+                "Brain & Memory Support",
+                "Bone & Joint Support"
+            ]
+        },
+        {
+            "brand": "Carbamide Forte",
+            "name": "Carbamide Forte Omega 3 Fish Oil 1000mg",
+            "price": "\u20b9389",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Brain & Memory Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "1mg",
+            "name": "Salmon Omega 3 Fish Oil Supplements 1000Mg",
+            "price": "\u20b9595",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Steadfast Nutrition",
+            "name": "Fish Oil \u2013 1000mg Omega-3 with EPA & DHA",
+            "price": "\u20b9800",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Truemeds",
+            "name": "Muscleblaze Mb Fish Oil 1000Mg Capsule 60",
+            "price": "\u20b9448.14",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Nveda",
+            "name": "Nveda Omega-3 Fish Oil",
+            "price": "\u20b9670",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Brain & Memory Support",
+                "Heart Support"
+            ]
+        },
+        {
+            "brand": "Nutridig Healthcare",
+            "name": "Fish Oil Omega-3 Softgel Capsules",
+            "price": "\u20b9295",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Neuherbs",
+            "name": "Omega 3 Fish Oil Capsules & Tablets Online Fish Oil - (200 Softgel)",
+            "price": "\u20b91,999",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Brain & Memory Support"
+            ]
+        },
+        {
+            "brand": "Wellbeing Nutrition",
+            "name": "3x Strength Omega 3 Fish Oil",
+            "price": "\u20b9969",
+            "category": "Fish Oil",
+            "benefits": [
+                "Bone & Joint Support",
+                "Eye Care",
+                "Heart Support"
+            ]
+        }
+    ],
+    {
+        "brand": "Centrum",
+        "name": "Centrum Omega-3 Fish Oil",
+        "price": "\u20b9755.65",
+        "category": "Fish Oil",
+        "benefits": [
+            "Joint Support",
+            "Heart Support",
+            "Brain & Memory Support"
+        ]
+    },
+    {
+        "brand": "Ace Blend",
+        "name": "Ace Blend Outshine Omega-3",
+        "price": "\u20b9975",
+        "category": "Fish Oil",
+        "benefits": [
+            "Eye Care",
+            "Heart Support",
+            "Brain & Memory Support"
+        ]
+    },
+    {
+        "brand": "Neuherbs",
+        "name": "Omega 3 Fish Oil Capsules & Tablets",
+        "price": "\u20b9749",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Brain & Memory Support"
+        ]
+    },
+    {
+        "brand": "YouWeFit",
+        "name": "YouWeFit Omega-3 Fish Oil",
+        "price": "\u20b9899",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Brain & Memory Support",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "HealthyHey Nutrition",
+        "name": "Fish Oil Omega 3 2000 mg EPA DHA",
+        "price": "\u20b9543",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "MuscleBlaze",
+        "name": "MuscleBlaze MB Fish Oil 1000 mg",
+        "price": "\u20b9709",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "TrueBasics",
+        "name": "TrueBasics Fish Oil with 1150mg Omega-3",
+        "price": "\u20b9869",
+        "category": "Fish Oil",
+        "benefits": [
+            "Eye Care",
+            "Brain & Memory Support",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "Nutrabay",
+        "name": "Nutrabay Fish Oil Omega 3 - 1000mg",
+        "price": "\u20b9399",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Hair, Skin & Nails",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "Wellbeing Nutrition",
+        "name": "4x Strength Omega 3 Fish Oil",
+        "price": "\u20b91,454",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "Swisse",
+        "name": "Swisse Fish Oil Omega 3, 200 Tablets",
+        "price": "\u20b92,339",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Brain & Memory Support"
+        ]
+    },
+    {
+        "brand": "Aiwo",
+        "name": "AIWO Ultimate Omega 3 Triple Strength",
+        "price": "\u20b91,860",
+        "category": "Fish Oil",
+        "benefits": [
+            "Eye Care",
+            "Hair, Skin & Nails",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "Bliss Welness",
+        "name": "8X Omega-3 Fish Oil",
+        "price": "\u20b91,899",
+        "category": "Fish Oil",
+        "benefits": [
+            "Heart Support",
+            "Brain & Memory Support",
+            "Bone & Joint Support"
+        ]
+    },
+    {
+        "brand": "Carbamide Forte",
+        "name": "Carbamide Forte Omega 3 Fish Oil 1000mg",
+        "price": "\u20b9389",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Brain & Memory Support",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "1mg",
+        "name": "Salmon Omega 3 Fish Oil Supplements 1000Mg",
+        "price": "\u20b9595",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "Steadfast Nutrition",
+        "name": "Fish Oil \u2013 1000mg Omega-3 with EPA & DHA",
+        "price": "\u20b9800",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "Truemeds",
+        "name": "Muscleblaze Mb Fish Oil 1000Mg Capsule 60",
+        "price": "\u20b9448.14",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "Nveda",
+        "name": "Nveda Omega-3 Fish Oil",
+        "price": "\u20b9670",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Brain & Memory Support",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "Nutridig Healthcare",
+        "name": "Fish Oil Omega-3 Softgel Capsules",
+        "price": "\u20b9295",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "Neuherbs",
+        "name": "Omega 3 Fish Oil Capsules & Tablets Online Fish Oil - (200 Softgel)",
+        "price": "\u20b91,999",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Brain & Memory Support"
+        ]
+    },
+    {
+        "brand": "Wellbeing Nutrition",
+        "name": "3x Strength Omega 3 Fish Oil",
+        "price": "\u20b9969",
+        "category": "Fish Oil",
+        "benefits": [
+            "Bone & Joint Support",
+            "Eye Care",
+            "Heart Support"
+        ]
+    },
+    {
+        "brand": "YouWeFit",
+        "name": "Omega-3 Fish Oil",
+        "price": "\u20b9399",
+        "category": "Fish Oil",
+        "benefits": [
+            "Heart Health",
+            "Brain Function",
+            "Joint Support"
+        ]
+    },
+    {
+        "brand": "Dr. Morepen",
+        "name": "Omega 3 Deep Sea Fish Oil Triple Strength",
+        "price": "\u20b9585",
+        "category": "Fish Oil",
+        "benefits": [
+            "Improved Heart Health",
+            "Reduced Inflammation",
+            "Cognitive Function"
+        ]
+    },
+    {
+        "brand": "TATA 1mg",
+        "name": "Salmon Omega 3 Fish Oil",
+        "price": "\u20b9261",
+        "category": "Fish Oil",
+        "benefits": [
+            "Cardiovascular Health",
+            "Brain Development",
+            "Eye Health"
+        ]
+    },
+    {
+        "brand": "GNC",
+        "name": "Triple Strength Fish Oil Softgels",
+        "price": "\u20b9599",
+        "category": "Fish Oil",
+        "benefits": [
+            "Joint Health",
+            "Heart Wellness",
+            "Immune System Support"
+        ]
+    },
+    {
+        "brand": "Neuherbs",
+        "name": "Deep Sea Omega 3 Fish Oil Softgels",
+        "price": "\u20b9749",
+        "category": "Fish Oil",
+        "benefits": [
+            "Anti-Inflammatory Effects",
+            "Improved Mental Clarity",
+            "Healthy Skin"
+        ]
+    }
+]
