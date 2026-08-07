@@ -8,6 +8,7 @@
     <h1>Supplement Store</h1>
 
     <a href="/add-product">Add New Product</a>
+    <a href="/optimize">Optimize Products</a>
 
     <hr>
 
@@ -20,6 +21,9 @@
                 <p><strong>Name:</strong> {{ product.name }}</p>
                 <p><strong>Price:</strong> {{ product.price }}</p>
                 <p><strong>Category:</strong> {{ product.category }}</p>
+                {% if product.best_for %}
+                    <p><strong>Best For:</strong> {{ product.best_for }}</p>
+                {% endif %}
                 <p><strong>Benefits:</strong></p>
                 <ul>
                     {% for benefit in product.benefits %}

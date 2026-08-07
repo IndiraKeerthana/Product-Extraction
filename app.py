@@ -3,6 +3,7 @@ import json
 import os
 from dotenv import load_dotenv
 from agents.extractor import extract_product_from_html   # ← Added this
+from agents.ProductOptimizer import improve_all_products, cleanproduct  # ← Added this
 
 load_dotenv()
 
@@ -62,6 +63,20 @@ def add_product():
             return render_template("add_product.html", error=f"Error while extracting product: {str(e)}")
 
     return render_template("add_product.html")
+
+@app.route("/optimize", methods=["GET", "POST"])
+
+def optimize():
+    products = load_products()
+    if not products:
+        return redirect(url_for("home"))
+    
+    products = cleanproduct(products)
+    improved_products = improve_all_products(products)
+
+    save_products(improved_products)
+
+    return redirect(url_for("home"))
 
 if __name__ == "__main__":
     app.run(debug=True)
