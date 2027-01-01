@@ -53,6 +53,8 @@ def add_product():
         try:
             extracted_products = extract_product_from_html(html_content)
 
+            if not extracted_products:
+                return render_template("add_product.html", error="No valid products were extracted.")
             products = load_products()
             products.extend(extracted_products)   # Important
             save_products(products)
@@ -60,7 +62,7 @@ def add_product():
             return redirect(url_for("home"))
 
         except Exception as e:
-            return render_template("add_product.html", error=f"Error while extracting product: {str(e)}")
+            return render_template("add_product.html", error="Product extraction failed. Check your setup and try again.")
 
     return render_template("add_product.html")
 
@@ -79,4 +81,4 @@ def optimize():
     return redirect(url_for("home"))
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run()

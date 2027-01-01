@@ -67,6 +67,7 @@ Important:
 - Return a list even if there is only one product
 - Do not return a single object
 - Do not add any explanation
+- Use only facts present in the content; do not invent missing prices or product benefits.
 
 Content:
 {cleaned_text}
@@ -93,14 +94,9 @@ Content:
         if isinstance(products, dict):
             products = [products]
 
-        return products
+        if not isinstance(products, list):
+            return []
+        return [product for product in products if isinstance(product, dict)]
 
-    except Exception as e:
-        print("Error while parsing:", e)
-        return [{
-            "brand": "Unknown",
-            "name": "Unknown Product",
-            "price": "N/A",
-            "category": "Fish Oil",
-            "benefits": ["Could not extract benefits"]
-        }]
+    except (ValueError, TypeError):
+        return []
