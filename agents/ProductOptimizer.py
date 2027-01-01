@@ -20,8 +20,8 @@ def improve_product(product):
         1. Mention the Brand name clearly and in proper format.
         2. Mention the product name clearly and in proper format.
         3. Mention the product category name clearly and in proper format.
-        4. Mention the price clearly in indian rupee, if not convert it to indian rupee.
-        5. Mention 4-6 benifits of the product in bullet points clearly.
+        4. Preserve the source price and currency; never guess or convert without a supplied exchange rate.
+        5. List only benefits supported by the original product information.
         6. Add a new feature best for.
         7. Using your knowledge, write for whom the product is best suitable for.
         Use the following format, and RETURN VALID JSON ONLY with these keys only:
@@ -31,7 +31,7 @@ def improve_product(product):
         "price": "",
         "category": "",
         "benefits": [],
-        "best_for": "",
+        "best_for": ""
         }}
         constraint: "Output should be valid json"
         """
@@ -57,9 +57,9 @@ def improve_product(product):
         raw_res = response.choices[0].message.content.strip()
         try:
                 if raw_res.startswith("```"):
-                        raw_res = raw_res.split("```")[1].replace("```json","").replace("```","").strip()
+                        raw_res = raw_res.split("\n", 1)[-1].removesuffix("```").strip()
                 improved_product = json.loads(raw_res)
-                return improved_product
+                return improved_product if isinstance(improved_product, dict) else product
         except Exception as e:
                 print("Agent error:",e)
                 product["best_for"]="General"
@@ -80,7 +80,7 @@ def cleanproduct(product):
                 if not brand or not name or not price:
                         continue  # Skip if any of the required fields are empty
 
-                if not benefits or len(benefits) == 0:
+                if not isinstance(benefits, list) or not benefits:
                         continue  # Skip if benefits are empty or less than 4
 
                 unique = (brand.lower(), name.lower(), price.lower())
